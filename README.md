@@ -23,3 +23,7 @@ Run the tests:
 ```bash
 pytest
 ```
+
+## Documentation
+
+- [Real-data and privacy guardrails](documentation/real-data-and-privacy-guardrails.md)
