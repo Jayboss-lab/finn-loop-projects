@@ -23,3 +23,7 @@ Run the tests:
 ```bash
 pytest
 ```
+
+## Product planning
+
+- [First-pass domain model](docs/product/domain-model-first-pass.md)
