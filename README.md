@@ -1,6 +1,8 @@
 # Finn Loop Projects
 
-A minimal FastAPI application with a Hello World endpoint.
+A minimal FastAPI application demonstrating Halo's fictional incident review
+workflow. All incident records are hard-coded samples held in process memory;
+there are no upload, persistence, OCR, or document-storage paths.
 
 ## Setup
 
@@ -16,7 +18,15 @@ Run the application:
 uvicorn app.main:app --reload
 ```
 
-The endpoint is available at `GET /hello`.
+Sample endpoints:
+
+- `GET /incidents`
+- `GET /incidents/{incident_id}`
+- `GET /dashboard/incident-summary`
+- `GET /reports/incident-summary`
+
+Halo assists with operational follow-up only and does not replace a centre's
+legally required incident records.
 
 Run the tests:
 
