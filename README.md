@@ -1,6 +1,9 @@
-# Finn Loop Projects
+# Halo role-view prototype
 
-A minimal FastAPI application with a Hello World endpoint.
+A minimal FastAPI prototype showing lightweight Centre Manager, Area Manager,
+and Approved Provider viewing modes over fictional local data. Role switching
+is presentational only; the project intentionally has no authentication,
+permissions, user management, persistence, or production dashboards.
 
 ## Setup
 
@@ -16,7 +19,8 @@ Run the application:
 uvicorn app.main:app --reload
 ```
 
-The endpoint is available at `GET /hello`.
+Open `http://127.0.0.1:8000/` for the prototype. The original `GET /hello`
+endpoint remains available.
 
 Run the tests:
 
