@@ -23,3 +23,7 @@ Run the tests:
 ```bash
 pytest
 ```
+
+## Planning documentation
+
+- [Integration categories and manual-import fallback](documentation/integrations.md)
