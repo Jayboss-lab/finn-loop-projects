@@ -2,6 +2,10 @@
 
 A minimal FastAPI application with a Hello World endpoint.
 
+## Project documents
+
+- [Halo structured discovery plan](docs/halo-structured-discovery-plan.md)
+
 ## Setup
 
 ```bash
