@@ -21,5 +21,9 @@ The endpoint is available at `GET /hello`.
 Run the tests:
 
 ```bash
-pytest
+python -m pytest
 ```
+
+## Planning documents
+
+- [Windows launch and centre-device mode](docs/windows-launch-and-centre-device-mode.md) — HALO-17 research into startup, sign-in, unlock, and kiosk deployment options. This is planning only; no startup behaviour is implemented in this prototype.
