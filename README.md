@@ -23,3 +23,7 @@ Run the tests:
 ```bash
 pytest
 ```
+
+## Product decisions
+
+- [Halo V1 dashboard hierarchy by user type](docs/product/dashboard-hierarchy-v1.md) (HALO-21)
